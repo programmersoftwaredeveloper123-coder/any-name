@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mama & Child Care Expert System — Supporting Every Mother, Protecting Every Child. Mfumo elekezi wa elimu, tathmini, na mwongozo wa rufaa kwa afya ya mama na mtoto." />
+  <title>Mama &amp; Child Care Expert System</title>
+
+  <!-- Mafaili ya Muonekano (Stylesheets) -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Kiungo cha haraka kwa watumiaji wanaotumia kibodi au visoma skrini -->
+  <a href="#main-content" class="skip-link">Ruka hadi kwenye maudhui makuu</a>
+
+  <!-- Bango la Tahadhari ya Dharura ya Kiafya -->
+  <div id="global-emergency-banner" class="emergency-banner hidden" role="alert" aria-live="assertive">
+    <div class="container emergency-banner-inner">
+      <div class="emergency-banner-text">
+        <strong>DHARURA YA KIAFYA:</strong>
+        <span>Dalili za hatari zimebainika. Tafadhali nenda kwenye kituo cha afya au hospitali iliyo karibu mara moja bila kusubiri.</span>
+      </div>
+      <button type="button" id="banner-emergency-btn" class="btn btn-emergency-sm" data-route="emergency">
+        Mwongozo wa Dharura
+      </button>
+    </div>
+  </div>
+
+  <!-- Sehemu ya Juu na Menyu ya Urambazaji (Header & Navigation) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" data-route="home" aria-label="Nyumbani - Mama & Child Care Expert System">
+        <span class="brand-logo-wrap" id="header-logo">
+          <svg class="brand-svg" width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" fill="#E6F4EA" stroke="#1E8E6E" stroke-width="2" />
+            <path d="M20 10.5C17.5 10.5 15.5 12.5 15.5 15C15.5 17.5 17.5 19.5 20 19.5C22.5 19.5 24.5 17.5 24.5 15C24.5 12.5 22.5 10.5 20 10.5Z" fill="#1E8E6E" />
+            <path d="M11.5 28.5C11.5 24.3579 15.3056 21 20 21C24.6944 21 28.5 24.3579 28.5 28.5" stroke="#1E8E6E" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="28" cy="13" r="4.2" fill="#2B7BB9" />
+          </svg>
+        </span>
+        <span class="brand-titles">
+          <span class="brand-name">Mama &amp; Child Care</span>
+          <span class="brand-tagline">Supporting Every Mother, Protecting Every Child.</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="mobile-menu-toggle"
+        aria-label="Fungua au funga menyu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Menyu kuu ya mfumo">
+        <ul class="nav-list" id="nav-list">
+          <li><button type="button" class="nav-link active" data-route="home">Nyumbani</button></li>
+          <li><button type="button" class="nav-link" data-route="dashboard">Dashibodi</button></li>
+          <li><button type="button" class="nav-link" data-route="experts">Mifumo 5 Elekezi</button></li>
+          <li><button type="button" class="nav-link" data-route="library">Maktaba ya Afya</button></li>
+          <li><button type="button" class="nav-link nav-link-emergency" data-route="emergency">Dharura</button></li>
+          <li><button type="button" class="nav-link" data-route="about">Kuhusu Mfumo</button></li>
+          <li><button type="button" class="nav-link" data-route="references">Marejeo</button></li>
+          <li><button type="button" class="nav-link" data-route="settings">Mipangilio</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Eneo Kuu la Kurasa za Mfumo (Dynamic Page Container) -->
+  <main id="main-content" class="main-content" tabindex="-1">
+    <div id="app-view" class="container app-view" aria-live="polite">
+      <!-- Maudhui ya ukurasa uliouchaguliwa yataingizwa hapa na JavaScript -->
+      <section class="card welcome-placeholder">
+        <h1>Mama &amp; Child Care Expert System</h1>
+        <p class="tagline">Supporting Every Mother, Protecting Every Child.</p>
+        
+      </section>
+    </div>
+  </main>
+
+  <!-- Sehemu ya Chini ya Ukurasa (Footer & Educational Disclaimer) -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-disclaimer">
+        <strong>ANGALIZO MUHIMU LA KIAFYA:</strong>
+        Mfumo huu ni zana ya kielimu na msaada wa maamuzi (<em>educational decision-support tool</em>); haubadilishi ushauri, uchunguzi, au matibabu ya daktari, muuguzi, mkunga, au hospitali. Ukiona dalili yoyote ya hatari, tafuta huduma ya afya mara moja.
+      </div>
+      <div class="footer-meta">
+        <span>Mama &amp; Child Care Expert System &bull; Marejeo: Wizara ya Afya Tanzania &amp; WHO</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mafaili ya Hazina ya Maarifa (Knowledge Base) -->
+  <script src="js/knowledge-base/kb-pregnancy-detection.js"></script>
+  <script src="js/knowledge-base/kb-pregnancy-growth.js"></script>
+  <script src="js/knowledge-base/kb-childbirth.js"></script>
+  <script src="js/knowledge-base/kb-newborn-care.js"></script>
+  <script src="js/knowledge-base/kb-child-development.js"></script>
+  <script src="js/knowledge-base/kb-health-library.js"></script>
+  <script src="js/knowledge-base/kb-references.js"></script>
+
+  <!-- Mafaili ya Sheria za Maamuzi (Rule Base - IF-THEN) -->
+  <script src="js/rules/rules-pregnancy-detection.js"></script>
+  <script src="js/rules/rules-pregnancy-growth.js"></script>
+  <script src="js/rules/rules-childbirth.js"></script>
+  <script src="js/rules/rules-newborn-care.js"></script>
+  <script src="js/rules/rules-child-development.js"></script>
+
+  <!-- Injini Kuu ya Mfumo Elekezi (Core Inference Engine) -->
+  <script src="js/core/inference-engine.js"></script>
+  <script src="js/core/explanation-facility.js"></script>
+  <script src="js/core/recommendation-engine.js"></script>
+
+  <!-- Moduli za Mifumo Elekezi Mitano (5 Expert Modules) -->
+  <script src="js/experts/expert1-detection.js"></script>
+  <script src="js/experts/expert2-growth.js"></script>
+  <script src="js/experts/expert3-childbirth.js"></script>
+  <script src="js/experts/expert4-newborn.js"></script>
+  <script src="js/experts/expert5-child-dev.js"></script>
+
+  <!-- Usimamizi wa Muonekano na Kurasa (UI Controllers) -->
+  <script src="js/ui/components-ui.js"></script>
+  <script src="js/ui/pages-renderer.js"></script>
+  <script src="js/ui/settings-manager.js"></script>
+  <script src="js/ui/router.js"></script>
+
+  <!-- Faili Kuu la Kuanzisha Mfumo -->
+  <script src="js/app.js"></script>
+</body>
+</html>
